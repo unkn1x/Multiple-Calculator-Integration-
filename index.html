@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Elite Health Center NYC | Patient Calculator </title>
+  <title>Elite Health Center NYC | Patient Calculators</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -33,10 +33,36 @@
     }
 
     .topbar {
+      position: relative;
       background: var(--navy);
       color: #ffffff;
       padding: 18px 24px;
       text-align: center;
+      min-height: 82px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .topbar__logo {
+      position: absolute;
+      left: 22px;
+      top: 50%;
+      transform: translateY(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--teal);
+      text-decoration: none;
+    }
+
+    .topbar__logo-img {
+      display: block;
+      height: 44px;
+      width: auto;
+      max-width: 190px;
+      object-fit: contain;
     }
 
     .topbar__brand {
@@ -191,6 +217,21 @@
     }
 
     @media (max-width: 900px) {
+      .topbar {
+        padding: 14px 16px;
+      }
+
+      .topbar__logo {
+        position: static;
+        transform: none;
+        margin-bottom: 8px;
+      }
+
+      .topbar__logo-img {
+        height: 38px;
+        max-width: 160px;
+      }
+
       .calculators-grid,
       .calculators-grid[data-layout="both"] {
         grid-template-columns: minmax(0, 1fr);
@@ -224,8 +265,15 @@
 </head>
 <body>
   <header class="topbar">
+    <a class="topbar__logo" href="#top" aria-label="Elite Health Center NYC Home">
+      <img
+        class="topbar__logo-img"
+        src="0a05765a-5d8f-40b0-872b-3d1c65126be7.webp"
+        alt="Elite Health Center NYC Logo"
+      >
+    </a>
     <div class="topbar__brand">Elite Health Center NYC</div>
-    <h1 class="topbar__title">Patient Calculator </h1>
+    <h1 class="topbar__title">Patient Calculators</h1>
   </header>
 
   <nav class="view-bar" aria-label="Calculator layout options">
